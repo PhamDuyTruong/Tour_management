@@ -1,0 +1,15 @@
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/bin/Debug/net8.0/TourManagement.Application.deps.json
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/bin/Debug/net8.0/TourManagement.Application.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/bin/Debug/net8.0/TourManagement.Application.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/bin/Debug/net8.0/TourManagement.Domain.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/bin/Debug/net8.0/TourManagement.Domain.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourManagement.Application.csproj.AssemblyReference.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourManagement.Application.AssemblyInfoInputs.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourManagement.Application.AssemblyInfo.cs
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourManagement.Application.csproj.CoreCompileInputs.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourMana.F28DA9BD.Up2Date
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourManagement.Application.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/refint/TourManagement.Application.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/TourManagement.Application.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Application/obj/Debug/net8.0/ref/TourManagement.Application.dll

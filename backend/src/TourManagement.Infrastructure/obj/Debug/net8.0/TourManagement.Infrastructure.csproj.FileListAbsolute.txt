@@ -1,0 +1,17 @@
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/bin/Debug/net8.0/TourManagement.Infrastructure.deps.json
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/bin/Debug/net8.0/TourManagement.Infrastructure.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/bin/Debug/net8.0/TourManagement.Infrastructure.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/bin/Debug/net8.0/TourManagement.Application.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/bin/Debug/net8.0/TourManagement.Domain.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/bin/Debug/net8.0/TourManagement.Application.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/bin/Debug/net8.0/TourManagement.Domain.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourManagement.Infrastructure.csproj.AssemblyReference.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourManagement.Infrastructure.AssemblyInfoInputs.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourManagement.Infrastructure.AssemblyInfo.cs
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourManagement.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourMana.0E27AB2A.Up2Date
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourManagement.Infrastructure.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/refint/TourManagement.Infrastructure.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/TourManagement.Infrastructure.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Infrastructure/obj/Debug/net8.0/ref/TourManagement.Infrastructure.dll

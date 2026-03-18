@@ -1,0 +1,11 @@
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/bin/Debug/net8.0/TourManagement.Domain.deps.json
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/bin/Debug/net8.0/TourManagement.Domain.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/bin/Debug/net8.0/TourManagement.Domain.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/TourManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/TourManagement.Domain.AssemblyInfoInputs.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/TourManagement.Domain.AssemblyInfo.cs
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/TourManagement.Domain.csproj.CoreCompileInputs.cache
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/TourManagement.Domain.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/refint/TourManagement.Domain.dll
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/TourManagement.Domain.pdb
+/Users/digiex/Desktop/Tour management/backend/src/TourManagement.Domain/obj/Debug/net8.0/ref/TourManagement.Domain.dll
